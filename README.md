@@ -17,3 +17,6 @@ The dataset contains 1000 sales records with fields like:
 - Sale Date
 ## Output
 The program generates insights and visualizations such as sales by region charts.
+## Visualization
+Example output chart:
+![Sales Chart](sales_chart.png)
